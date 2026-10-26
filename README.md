@@ -127,6 +127,7 @@
 - [MonkeyOCR](https://github.com/Yuliang-Liu/MonkeyOCR)
 
 #### 开源
+- [mobile-mcp](https://github.com/mobile-next/mobile-mcp)
 - [mobilerun](https://github.com/droidrun/mobilerun)
 - [AutoGod](https://github.com/kodesh-talent/AutoGod)
 - [OpenGUI](https://github.com/Core-Mate/OpenGUI)
