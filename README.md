@@ -127,6 +127,7 @@
 - [MonkeyOCR](https://github.com/Yuliang-Liu/MonkeyOCR)
 
 #### 开源
+- [nectarlink](https://github.com/thtbee/nectarlink)
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop)
 - [mobile-mcp](https://github.com/mobile-next/mobile-mcp)
 - [mobilerun](https://github.com/droidrun/mobilerun)
